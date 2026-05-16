@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estado de Guanajuato</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f0f0f0;
+    color:#333;
+    line-height:1.8;
+}
+
+/* ENCABEZADO */
+
+header{
+    background:url("gua.jpg") no-repeat center/cover;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+header div{
+    background:rgba(0,0,0,0.6);
+    padding:30px;
+    border-radius:20px;
+}
+
+header h1{
+    font-size:70px;
+}
+
+header p{
+    font-size:25px;
+    margin-top:10px;
+}
+
+/* MENÚ */
+
+nav{
+    background:#8B0000;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+/* SECCIONES */
+
+section{
+    background:white;
+    width:90%;
+    margin:30px auto;
+    padding:50px;
+    border-radius:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#8B0000;
+    margin-bottom:20px;
+    font-size:40px;
+}
+
+p{
+    margin-bottom:20px;
+    text-align:justify;
+}
+
+ul{
+    margin-left:30px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+/* TARJETAS */
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 👈 3 por fila */
+    gap: 20px;
+}
+.card{
+    background:#fafafa;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 8px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+/* GALERÍA */
+
+.grid-hospedaje{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.card{
+    text-align: center;
+    background: #fff;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.03);
+}
+
+.card img{
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+}
+/* VIDEO */
+
+iframe{
+    width:100%;
+    border-radius:15px;
+}
+
+/* BOTÓN */
+
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:red;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:45px;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div>
+<h1 style="font-family: Times New Roma;">
+    Guanajuato
+</h1></header>
+
+<nav>
+
+<a href="#datos">Datos Generales</a>
+<a href="#costumbres">Costumbres</a>
+<a href="#tradiciones">Tradiciones</a>
+<a href="#gastronomia">Gastronomía</a>
+<a href="#musica">Música</a>
+<a href="#lugares">Lugares</a>
+<a href="#hospedaje">Hospedaje</a>
+<a href="#video">Video</a>
+<a href="#equipo">Equipo</a>
+<a href="#conclusion">Conclusión</a>
+</nav>
+
+<!-- DATOS GENERALES -->
+
+<section id="datos">
+
+<h2>Datos Generales y Ubicación</h2>
+
+<h3>Historia</h3>
+
+<p>
+La historia del estado de Guanajuato está muy relacionada con la minería, ya que desde la época colonial fue uno de los lugares más importantes para la extracción de plata en México. Durante el virreinato, las minas de ciudades como Guanajuato hicieron que la región fuera una de las más ricas y valiosas para la Corona española. Gracias a esto, se construyeron edificios, templos y calles que hoy forman parte de su patrimonio histórico.
+Uno de los hechos más importantes en la historia del estado fue su participación en el inicio de la Independencia de México en 1810. En la ciudad de Dolores, el cura Miguel Hidalgo dio el famoso “Grito de Dolores”, que marcó el comienzo de la lucha por la independencia. Poco después, ocurrió la toma de la Alhóndiga de Granaditas en la ciudad de Guanajuato, un evento clave en esta etapa histórica.</p>
+
+<p>
+Con el paso del tiempo, Guanajuato se convirtió en un estado con gran desarrollo agrícola, industrial y cultural. Sus ciudades crecieron gracias al comercio, la minería y posteriormente la industria moderna, convirtiéndose en una de las regiones más importantes del país.
+Hoy en día, Guanajuato es reconocido no solo por su historia, sino también por su riqueza cultural, sus tradiciones y su importancia económica dentro de México.
+</p>
+
+<h3>Habitantes</h3>
+
+<p>
+El estado de Guanajuato tiene alrededor de 6 millones de habitantes (sin contar a las moimas), siendo uno de los estados mas poblados del pais. Sus ciudades mas importantes son Leon, Irapuato y Celaya.
+</p>
+
+<h3>Superficie</h3>
+
+<p>
+La superficie del estado de Guanajuato es de aproximadamente 30,608 km², lo que lo coloca como un estado de tamaño medio dentro del país. Este territorio representa cerca del 1.5% de la superficie total de México.
+Guanajuato se encuentra en la región centro-norte del país y es un estado sin salida al mar, es decir, no tiene costa. Su forma territorial es relativamente compacta, aunque presenta variaciones importantes en su relieve. En su territorio se combinan zonas montañosas, sierras y amplios valles, lo que influye en su clima y en las actividades económicas de la región.
+Una parte importante del estado pertenece a la región del Bajío, que es conocida por ser una de las zonas más productivas de México, especialmente en agricultura e industria. Esto ha permitido que ciudades como León, Irapuato y Celaya crezcan y tengan gran importancia económica dentro del país.
+En comparación con otros estados, Guanajuato es más pequeño que entidades como Chihuahua o Sonora, pero más grande que estados como Tlaxcala o Morelos, lo que ayuda a entender mejor su posición dentro del territorio nacional.</p>
+
+<h3>Importancia económica</h3>
+
+<p>
+La importancia económica del estado de Guanajuato es muy alta dentro del país, ya que forma parte del llamado corredor industrial del Bajío, una de las regiones más dinámicas de México. Su economía se basa principalmente en la industria manufacturera, especialmente en los sectores automotriz, autopartes, metalmecánico y químico, lo que ha atraído a numerosas empresas nacionales e internacionales.
+Además de la industria, Guanajuato también tiene una fuerte actividad agrícola. En el campo se producen cultivos como maíz, trigo, sorgo y fresas, que no solo abastecen al estado, sino que también se distribuyen a otras partes del país e incluso se exportan. Esto hace que el sector primario siga siendo importante, especialmente en las zonas rurales.
+El turismo también aporta de manera significativa a la economía, ya que el estado cuenta con ciudades históricas como Guanajuato capital y San Miguel de Allende, que reciben visitantes nacionales y extranjeros durante todo el año. Estas actividades generan empleos y fortalecen el comercio y los servicios.
+En conjunto, la combinación de industria, agricultura y turismo convierte a Guanajuato en uno de los estados con mayor crecimiento económico en México y una pieza clave para la economía nacional.</p>
+
+<h3>Clima</h3>
+
+<p>
+El clima del estado de Guanajuato es variado, pero en general se considera templado subhúmedo en gran parte del territorio. Esto significa que la temperatura no suele ser extrema durante todo el año, aunque sí hay diferencias entre regiones debido a la altitud.
+En las zonas altas, como la capital del estado, el clima tiende a ser más fresco, con temperaturas suaves durante el día y noches frías, especialmente en invierno. En cambio, en regiones del Bajío, como Irapuato o Celaya, el clima es más cálido y seco, con veranos donde las temperaturas pueden subir bastante.
+Las lluvias se presentan principalmente en verano, entre los meses de junio y septiembre, mientras que el resto del año suele ser más seco. El invierno es relativamente frío, aunque no extremo, y en algunas zonas altas pueden registrarse heladas ligeras.
+En general, el clima de Guanajuato se caracteriza por ser agradable en gran parte del año, lo que favorece tanto la agricultura como el turismo
+</p>
+
+
+<h3>Mapa</h3>
+
+<center>
+<iframe
+src="https://www.google.com/maps?q=Guanajuato,Mexico&output=embed"
+height="400"
+style="width:80%; border:0; border-radius:15px;">
+</iframe>
+</center>
+
+</section>
+
+<!-- COSTUMBRES -->
+
+<section id="costumbres">
+
+<h2>Costumbres Típicas</h2>
+
+<p>
+Las costumbres típicas del estado de Guanajuato están muy ligadas a la vida familiar, la religión y las celebraciones comunitarias. En muchas localidades es común participar en fiestas patronales, donde se combinan procesiones religiosas, música tradicional, danzas y ferias con comida típica. Estas celebraciones suelen reunir a toda la comunidad y fortalecen la identidad cultural de cada región.
+También es muy característico el uso de música tradicional como el mariachi y las bandas locales en fiestas y eventos importantes, así como las danzas folklóricas que representan historias religiosas o indígenas. 
+</p>
+
+<p>
+En algunos pueblos aún se conservan tradiciones como las callejoneadas, especialmente en la capital del estado, donde grupos de músicos y estudiantes recorren las calles estrechas interpretando canciones populares y contando historias.
+En la vida cotidiana, la gastronomía también forma parte de las costumbres, con platillos como las enchiladas mineras, las guacamayas o los tamales, que suelen prepararse en reuniones familiares o celebraciones. Además, en varias comunidades se mantiene la elaboración de artesanías, como el trabajo en cuero, textiles y cerámica, que se transmite de generación en generación.
+En conjunto, estas costumbres muestran cómo en Guanajuato se mantiene viva una cultura que mezcla tradición, convivencia social y expresiones artísticas que siguen siendo parte importante de la vida diaria.
+</p>
+
+<style>
+@keyframes rebote {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(80vw - 525px)); }
+}
+</style>
+
+<img src="cultura.jpg" style="width:525px; animation: rebote 2s infinite alternate linear;">
+
+</section>
+
+<!-- TRADICIONES -->
+
+<section id="tradiciones">
+
+<h2>Tradiciones</h2>
+
+
+<p>
+Las tradiciones del estado de Guanajuato están muy marcadas por su historia colonial, la religión y las expresiones culturales que se han mantenido a lo largo del tiempo.
+Una de las tradiciones más representativas es la celebración de la Virgen de los Dolores, especialmente en la ciudad de Guanajuato. En esta fecha es común que las casas y edificios coloquen altares con flores, frutas y agua, en honor a la Virgen, como muestra de devoción. También destaca el Día de Muertos, donde las familias recuerdan a sus seres queridos con ofrendas, comida típica, flores de cempasúchil y visitas a los panteones.
+</p>
+
+<p>
+Otra tradición muy característica son las callejoneadas, que se realizan principalmente en la capital del estado. En ellas, estudiantinas recorren las calles estrechas cantando, contando leyendas y animando a las personas con música tradicional, lo que forma parte importante de la identidad turística y cultural del lugar.
+Además, el estado es reconocido por el Festival Internacional Cervantino, que aunque tiene un enfoque cultural moderno, se ha convertido en una tradición anual de gran importancia, reuniendo artistas de todo el mundo en teatro, música y danza.
+En conjunto, estas tradiciones muestran cómo en Guanajuato se mantiene viva una mezcla de religión, historia y cultura popular que sigue siendo parte esencial de la vida de sus habitantes.
+<p>
+
+<style>
+@keyframes rebote {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(80vw - 525px)); }
+}
+</style>
+
+<img src="tra.jpg" style="width:525px; animation: rebote 2s infinite alternate linear;">
+</section>
+
+
+<!-- GASTRONOMÍA -->
+
+<section id="gastronomia">
+
+<h2>Gastronomía</h2>
+
+<div class="carousel">
+
+  <button class="btn" onclick="prev()"> ← </button>
+
+  <div class="card">
+
+    <img id="img" src="en.jpg" alt="Platillo">
+
+    <h2 id="title">Enchiladas mineras</h2>
+
+    <p id="text">
+      Tortillas rellenas de queso o pollo, bañadas en salsa de chile y acompañadas con papa y zanahoria.
+    </p>
+
+  </div>
+
+  <button class="btn" onclick="next()"> → </button>
+
+</div>
+
+<style>
+  .carousel{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+    margin-top:30px;
+  }
+
+  .card{
+    width:300px;
+    text-align:center;
+    background:#fff;
+    padding:15px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+  }
+
+  .card img{
+    width:100%;
+    border-radius:10px;
+  }
+
+  .btn{
+    font-size:25px;
+    background:none;
+    border:none;
+    cursor:pointer;
+  }
+</style>
+
+<script>
+  const platos = [
+    {
+      img: "en.jpg",
+      title: "Enchiladas mineras",
+      text: "Tortillas rellenas de queso o pollo, bañadas en salsa de chile y acompañadas con papa y zanahoria."
+    },
+    {
+      img: "gu.jpg",
+      title: "Guacamayas",
+      text: "Bolillos rellenos de chicharrón duro con salsa picante, muy populares en León."
+    },
+    {
+      img: "ca.jpg",
+      title: "Cajeta de Celaya",
+      text: "Dulce hecho con leche de cabra y azúcar, uno de los más famosos de Guanajuato."
+    },
+    {
+      img: "cha.jpg",
+      title: "Charamuscas",
+      text: "Dulces de piloncillo con formas divertidas como momias."
+    },
+    {
+      img: "ta.jpg",
+      title: "Tamales",
+      text: "Masa de maíz rellena de carne, salsa o dulce, cocida al vapor."
+    },
+    {
+      img: "fi.jpg",
+      title: "Fiambre",
+      text: "Ensalada fría con carnes, verduras y vinagre, típica en fiestas."
+    }
+  ];
+
+  let index = 0;
+
+  function show(){
+    document.getElementById("img").src = platos[index].img;
+    document.getElementById("title").textContent = platos[index].title;
+    document.getElementById("text").textContent = platos[index].text;
+  }
+
+  function next(){
+    index = (index + 1) % platos.length;
+    show();
+  }
+
+  function prev(){
+    index = (index - 1 + platos.length) % platos.length;
+    show();
+  }
+</script>
+</section>
+
+<!-- MÚSICA -->
+
+<section id="musica">
+
+<h2>Música</h2>
+
+<p>
+        La música es una parte muy importante de la cultura de Guanajuato,
+        ya que representa las tradiciones, costumbres y alegría de su gente.
+        En este estado son muy populares los grupos de estudiantinas,
+        mariachis y bandas que llenan las calles de música durante las
+        festividades y celebraciones.
+    </p>
+
+    <p>
+        Uno de los símbolos musicales más conocidos de Guanajuato son las
+        estudiantinas, grupos de músicos que recorren los callejones de la
+        ciudad cantando canciones tradicionales y contando leyendas.
+        Estas agrupaciones utilizan instrumentos como guitarras,
+        panderos, violines y acordeones.
+    </p>
+
+    <p>
+        Además, en Guanajuato se realizan importantes festivales culturales
+        y musicales, como el Festival Internacional Cervantino, considerado
+        uno de los eventos culturales más importantes de América Latina.
+<center>
+<img src="mus.jpg" alt="Guanajuato" width="450">
+<video controls width="400">
+<source src="musica.mp4" type=video/mp4>
+</video>
+</center>
+
+    </p>
+</section>
+
+<!-- LUGARES -->
+
+<section id="lugares">
+
+<h2>Lugares Turísticos</h2>
+
+<div class="cards">
+
+  <div class="card">
+    <h3>Callejón del Beso</h3>
+    <img src="bes.jpg" width="100%">
+    <p>El Callejón del Beso es uno de los rincones más famosos y románticos de Guanajuato capital. Se trata de un callejón extremadamente estrecho donde los balcones de dos casas opuestas están tan cerca (a unos 70 cm) que las personas pueden besarse desde ellos.</p>
+  </div>
+
+  <div class="card">
+    <h3>Teatro Juárez</h3>
+    <img src="tea.jpg" width="100%">
+    <p> El Teatro Juárez es uno de los teatros más importantes y famosos de México. Se encuentra en el centro de Guanajuato, frente al Jardín Unión. Fue construido entre 1873 y 1903 y destaca por su estilo neoclásico, sus grandes columnas y sus leones de bronce en la entrada. Actualmente es un lugar muy importante para la cultura, ya que ahí se realizan obras de teatro, conciertos y eventos como el Festival Internacional Cervantino.</p>
+  </div>
+
+  <div class="card">
+    <h3>Museo de las Momias</h3>
+    <img src="mom.jpg" width="100%">
+    <p> El Museo de las Momias de Guanajuato es uno de los lugares más famosos de Guanajuato. En este museo se exhiben momias reales que se conservaron de forma natural debido al clima y las condiciones del suelo. Actualmente es una importante atracción turística e histórica de México.</p>
+  </div>
+
+  <div class="card">
+    <h3>San Miguel de Allende</h3>
+    <img src="san.jpg" width="100%">
+    <p>San Miguel de Allende es una de las ciudades más famosas de Guanajuato por su arquitectura colonial, sus calles empedradas y su ambiente turístico. Es considerada Patrimonio de la Humanidad y destaca por la Parroquia de San Miguel Arcángel y sus actividades culturales y artísticas.</p>
+  </div>
+
+  <div class="card">
+    <h3>Alhóndiga de Granaditas</h3>
+    <img src="a.jpg" width="100%">
+    <p>a Alhóndiga de Granaditas es un edificio histórico muy importante de Guanajuato. Fue construida como almacén de granos y se hizo famosa por la batalla de la Independencia de México en 1810. Actualmente funciona como museo y conserva objetos históricos y culturales.</p>
+  </div>
+
+  <div class="card">
+    <h3>Dolores Hidalgo</h3>
+    <img src="do.jpg" width="100%">
+    <p>Dolores Hidalgo es conocido como la cuna de la Independencia de México, porque ahí el cura Miguel Hidalgo dio el Grito de Independencia en 1810. La ciudad destaca por su importancia histórica, su cerámica y sus tradicionales nieves de muchos sabores.</p>
+  </div>
+
+  <div class="card">
+    <h3>León</h3>
+    <img src="le.jpg" width="100%">
+    <p>León es una de las ciudades más grandes e importantes de Guanajuato. Es reconocida por su industria del calzado y del cuero, por lo que también es llamada la “Capital Mundial del Calzado”. Además, destaca por su comercio, cultura y eventos como la Feria de León.</p>
+  </div>
+
+  <div class="card">
+    <h3>Mineral de Pozos</h3>
+    <img src="mi.jpg" width="100%">
+    <p>Mineral de Pozos es un antiguo pueblo minero de Guanajuato conocido por sus ruinas, minas y ambiente tranquilo. Actualmente es un Pueblo Mágico y destaca por su historia, arte y arquitectura antigua.</p>
+  </div>
+
+  <div class="card">
+    <h3>Universidad de Guanajuato</h3>
+    <img src="un.jpg" width="100%">
+    <p>La Universidad de Guanajuato es una de las universidades más importantes del estado. Destaca por su gran escalinata y su edificio histórico en el centro de Guanajuato. Ofrece distintas carreras y es reconocida por su cultura y nivel académico.</p>
+  </div>
+
+</div>
+
+</section>
+
+<!-- HOSPEDAJE -->
+
+<section id="hospedaje">
+
+<h2>Lugares para hospedarse</h2>
+
+<p>
+    Guanajuato cuenta con una gran variedad de hoteles y lugares para hospedarse,
+    desde hoteles coloniales hasta hospedajes modernos ubicados cerca del centro
+    histórico y de los principales lugares turísticos.
+</p>
+
+<div class="grid-hospedaje">
+
+    <div class="card">
+        <a href="https://rmhoteles.com.mx/hotel-real-guanajuato" target="_blank">
+            <h3>Hotel Real Guanajuato</h3>
+            <img src="h1.jpg" alt="Hotel Real Guanajuato">
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="http://www.hotelesrealdeminas.com.mx/" target="_blank">
+            <h3>Hotel Real de Minas</h3>
+            <img src="h2.jpg" alt="Hotel Real de Minas">
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="https://www.castillosantacecilia.com.mx/" target="_blank">
+            <h3>Hotel Castillo Santa Cecilia</h3>
+            <img src="h3.jpg" alt="Hotel Castillo Santa Cecilia">
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="https://hotelsandiegogto.com.mx/" target="_blank">
+            <h3>Hotel San Diego</h3>
+            <img src="h4.jpg" alt="Hotel San Diego">
+        </a>
+    </div>
+
+</div>
+
+<p>
+    Estos hoteles son muy visitados por turistas gracias a su buena ubicación,
+    comodidad y cercanía con lugares históricos y culturales de Guanajuato.
+</p>
+
+</section>
+
+<!-- VIDEO -->
+
+<section id="video">
+
+<h2>Video</h2>
+
+<center>
+<video controls width="700">
+<source src="video.mp4" type=video/mp4>
+</video>
+</center>
+
+</section>
+
+<!-- EQUIPO -->
+
+<section id="equipo">
+
+<h2>Equipo</h2>
+
+<ul>
+
+<li>Alexis</li>
+<p>
+Alexix Perez Ambris;Nacido en Celaya Guanajuato el 30 de Octubre del 2008, estudia ingeneria en sistemas en Colegio de Bachilleres y con su compañero Uzziel, realizo esta pagina web para que mas personas conozcan este bello estado, y actualmente sigue estudiando para lograr sus mestas. 
+</p>
+<li>Alexis</li>
+<p>
+Uzziel Josafat Santoyo Fuentes;Nacido en el Estado de Mexico el 24 de Junio del 2008, estudia ingeneria en sistemas en Colegio de Bachilleres y con su compañero Alexis, realizo esta pagina web para que mas personas conozcan este bello estado, y actualmente sigue estudiando para lograr sus sueños.
+</p>
+
+<center>
+<img src="equipo.jpeg" alt="guanajuato" width="325">
+<img src="momia2.jpeg" alt="guanajuato" width="300">
+</center>
+
+</ul>
+
+</section>
+
+<!-- CONCLUSIÓN -->
+
+<section id="conclusion">
+
+<h2>Conclusión</h2>
+
+<p>
+En conclusión, Guanajuato es un estado muy importante de México por su gran variedad de actividades económicas, culturales y turísticas. Cada municipio aporta algo diferente que lo hace único y valioso.
+León destaca por su industria del calzado y su crecimiento económico. Celaya combina agricultura e industria y es conocida por su cajeta. Irapuato es famosa por la producción de fresas. Y San Miguel de Allende sobresale por su turismo y su riqueza cultural.
+En general, Guanajuato es un estado con mucha historia, tradición y desarrollo.
+Como recomendación, es muy buena idea visitar Guanajuato porque puedes conocer ciudades con mucha cultura, comida típica y lugares muy bonitos que representan lo mejor de México.
+</section>
+
+<button id="topBtn" onclick="topFunction()">↑</button>
+
+<footer>
+<p>Proyecto de Guanajuato | Elaborado por Uzziel y Alexis</p>
+</footer>
+
+<script>
+
+function topFunction(){
+    window.scrollTo({
+        top:0,
+        behavior:'smooth'
+    });
+}
+
+</script>
+
+</body>
+</html>
